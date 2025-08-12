@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 62.5%;
+    background-color: rgb(234, 161, 26);
+}
+h1{
+    display: flex;
+    justify-content: center;
+    font-size: 3rem;
+    color: rgb(165, 28, 10);
+    padding: 1rem;
+}
+.lista{
+    display: flex;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: rgb(255, 255, 255);
+    margin-bottom: 2rem;
+}
+#listaPokemones{
+    display: flex;
+    justify-content:center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    
+}
+article{
+    position: relative;
+    border-radius: 1rem;
+    background-color: azure;
+    width: auto;
+    box-shadow: black;
+}
+#tituloTarjetas{
+    font-size: 1.5rem;
+    color:rgb(253, 8, 8);
+    text-align: center;
+    margin: 1rem;
+
+}
